@@ -13,6 +13,6 @@ end
 handle = api.RegisterPlugin({
     id=id, logicalSourceId="tracker:ellesmere", title="EllesmereUI",
     version="1.0.0", apiMajor=1, minApiMinor=0,
-    upstream={"EllesmereUIQuestTracker"}, interfaces={16001}, capabilities={"trackerOverlay"},
+    upstream={"EllesmereUIQuestTracker"}, interfaces={16001, 120107}, capabilities={"trackerOverlay"},
     settings={offset={kind="integer", scope="account", default=0, min=-240, max=240}},
 }, NS.Tracker)

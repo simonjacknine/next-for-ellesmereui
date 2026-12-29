@@ -1,6 +1,10 @@
 # EllesmereUI quest tracker contract
 
-NextEllesmere supplies `tracker:ellesmere` to NextConnectAPI 1.0. The alpha targets WoW Forever 1.60.1.71619 (interface 16001). Connect handles login, settings, enablement and late loading of `EllesmereUIQuestTracker`. Core owns all protected buttons and actions.
+NextEllesmere supplies `tracker:ellesmere` to NextConnectAPI 1.0. Connect handles login, settings, enablement and late loading of `EllesmereUIQuestTracker`. Core owns all protected buttons and actions.
+
+**Client preview** · WoW Forever, Retail. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+The QuestTracker module lists 120107 and 16001. Enable the custom tracker and check moving and recycled rows on both clients.
 
 ## Host reference
 
